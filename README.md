@@ -1,34 +1,24 @@
- <div align="center">
-
-# 🌍 QuakeScope
-### Global Seismicity Outlook 2027
-
-<img
-  src="docs/banner.png"
-  alt="QuakeScope — Global Seismicity Outlook 2027"
-  width="100%"
-/>
-
-**Where are M5.5+ earthquakes more likely to occur in 2027?**
-
-A machine-learning-based relative risk ranking of 16,200 geographical grid cells, visualized through an interactive 3D globe.
-
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
-[![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs)](https://threejs.org/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-
-[Features](#-features) • [Architecture](#-system-architecture) • [Machine Learning](#-machine-learning-approach) • [Performance](#-model-performance) • [Installation](#-getting-started) • [Limitations](#-limitations--scientific-caveats)
-
+<div align="center">
+ 
+<img src="docs/banner.png" alt="QuakeScope: Global Seismicity Outlook 2027" width="100%">
+ 
+### Where are M5.5+ earthquakes most likely in 2027?
+A machine-learning ranking of 16,200 grid cells, on an interactive 3D globe.
+ 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+ 
+[✨ Features](#-features) • [🧠 How it works](#-how-it-works) • [📊 Performance](#-model-performance) • [🚀 Setup](#-getting-started) • [🔍 Limitations](#-limitations)
+ 
 </div>
-
+ 
 > [!WARNING]
-> **Research project, not an earthquake prediction or early-warning system.**
->
-> QuakeScope estimates relative geographical risk rankings based on historical seismicity. It cannot predict the exact time, location, magnitude or occurrence of an individual earthquake. Its scores are not calibrated probabilities and must not be used for emergency decisions.
-
+> **Research project, not an earthquake prediction or warning system.** It cannot tell when, where exactly, or how strong an earthquake will be.
+ 
+<p align="center"><img src="docs/screenshot.png" alt="QuakeScope globe" width="100%"></p> 
+ 
 ---
 
 ## 🌐 Overview
