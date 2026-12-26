@@ -4,7 +4,7 @@
 ### Global Seismicity Outlook 2027
 
 <img
-  src="docs/banner.svg"
+  src="docs/banner.png"
   alt="QuakeScope — Global Seismicity Outlook 2027"
   width="100%"
 />
