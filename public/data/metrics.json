@@ -1,0 +1,5 @@
+{
+  "test_period": null,
+  "model": { "roc_auc": null, "pr_auc": null, "top5_capture": null },
+  "baseline": { "roc_auc": null, "pr_auc": null, "top5_capture": null }
+}
