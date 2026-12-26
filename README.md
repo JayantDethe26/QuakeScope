@@ -3,6 +3,12 @@
 # 🌍 QuakeScope
 ### Global Seismicity Outlook 2027
 
+<img
+  src="docs/banner.svg"
+  alt="QuakeScope — Global Seismicity Outlook 2027"
+  width="100%"
+/>
+
 **Where are M5.5+ earthquakes more likely to occur in 2027?**
 
 A machine-learning-based relative risk ranking of 16,200 geographical grid cells, visualized through an interactive 3D globe.
@@ -454,7 +460,7 @@ seismic-risk-forecast/
 │   └── data.js
 │
 ├── docs/
-│   └── banner.svg
+│   └── banner.png
 │
 ├── package.json
 ├── package-lock.json
